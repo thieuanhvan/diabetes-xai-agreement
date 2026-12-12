@@ -1,0 +1,45 @@
+{
+  "script": "exp_a_b_transfer_calibration_faithfulness.py",
+  "run_at": "2026-12-12 08:45:45",
+  "seconds": 2272,
+  "python": "3.13.9",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "sklearn": "1.7.2",
+  "xgboost": "3.2.0",
+  "numpy": "2.3.5",
+  "pandas": "2.3.3",
+  "features": [
+    "HighBP",
+    "HighChol",
+    "CholCheck",
+    "BMI",
+    "Smoker",
+    "Stroke",
+    "HeartDiseaseorAttack",
+    "PhysActivity",
+    "NoDocbcCost",
+    "GenHlth",
+    "MentHlth",
+    "PhysHlth",
+    "DiffWalk",
+    "Sex",
+    "Age",
+    "Education",
+    "Income"
+  ],
+  "n_boot": 1000,
+  "seeds": [
+    42,
+    7,
+    123,
+    2024,
+    31337
+  ],
+  "core": [
+    "Age",
+    "BMI",
+    "GenHlth",
+    "HighBP",
+    "HighChol"
+  ]
+}

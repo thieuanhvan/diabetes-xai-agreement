@@ -1,0 +1,9 @@
+model,rule,n_vectors,core
+XGB,BreakEven,6,Age|BMI|GenHlth|HighBP|HighChol
+XGB,cABC,6,Age|BMI|GenHlth|HighBP
+RF,BreakEven,6,Age|BMI|GenHlth|HighBP|HighChol
+RF,cABC,6,Age|BMI|GenHlth|HighBP|HighChol
+LR,BreakEven,6,Age|BMI|GenHlth|HighBP|HighChol
+LR,cABC,6,Age|BMI|GenHlth|HighBP
+Tất cả,BreakEven,18,Age|BMI|GenHlth|HighBP|HighChol
+Tất cả,cABC,18,Age|BMI|GenHlth|HighBP
